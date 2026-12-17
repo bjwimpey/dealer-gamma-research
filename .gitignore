@@ -1,0 +1,16 @@
+# market data: Databento license prohibits redistribution
+data/
+*.parquet
+*.csv
+*.dbn
+*.dbn.zst
+gamma_cache/
+gamma_cache*/
+
+# generated outputs
+*.png
+!docs/**/*.png
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
