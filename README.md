@@ -4,6 +4,8 @@ Empirical tests of whether dealer gamma exposure (GEX) predicts realized
 volatility in index futures, and whether that relationship is tradable beyond
 its use as a risk input.
 
+Code developed by Bradley J. Wimpey with AI-assisted drafting and implementation under his direction. He is responsible for the research design, methodology, results, and all claims.
+
 ## Findings
 
 - Dealer gamma reliably predicts **realized volatility regime**, the sign and
